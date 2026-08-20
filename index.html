@@ -1,0 +1,1693 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="theme-color" content="#152018">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Arlet">
+<meta name="application-name" content="Arlet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAI6ElEQVR4nI2XaWxc1RXHf+feN+/NeGzHjuOwJcFNQmIcAmEpFFJIo0QFQigodFKKWglBBP1QJMoHPhSBGaH2U4WgUlWJgtqyNbKhpWlBNFCCadkhiSE7OEuzYCdO4oztmXlv3runH8Y2sXECR7qfzrn3nuV/NuE0pIp0dubM6tWdCUDKCtHr18zt+WxwYe9A/K3BsjY7Reoz0n/2FLtn9tzMlvR17+4MKwpAR0fO5nKdTgQ91R9yKkZHDru6kwRA/7N41n/fG/rxpv9FN/UciS88XCRbiCBMAIXAgzofmmsozW2yWxbNCtZdc1n2L7LsnZ5RRUaN+EYKtLcv8fL5rlj3LGnYsHbggTd2lO7e2Kt1u09A0QliRK0Vx4hpRpXYqWiiJmOUlnq4+EwpLZuffmr597KPyOJ3D4+++bUKjAp+8adLl764sfiHddsrc7YdAz/txRnfGCuIQaUQOa6cUYMHvLW/yJTA4BB1oKXQubAce/OmwMpW78CqS7I/a1nz8csduZxd3TneE+MU2NC+xFua74o//d2iO599r/jEC9tj43w/rs8Y65yKG42kCJUw5lcXpAkM3P9pGet7oDrKxhrRwbJLXDnyVrV63Pbtmnsvu3fz4xM9YSZ+vvG3i+586u3ik3/+JCFdl3a1gXhJomMwskDRwfJMhVkpxxnWcW0mouiqPABRSBKVGl+82ilp99yWJHnqneJj7z160S/y+a54Q/sSb5wCHbmcXZrvig8+c/nVHR8Wn1i7NU6mTwtA1YgqJYWiCgYIgZleworaCqEKZRW+n40510sIqcoUVShpFRvq1Jw5LTB/3ZnEHR+XHu158tIblua74o5czjKCH9na1qnaf139C+8XnuncFpumqWnRRE2kwgzrWFNXpjUVEyuUnfDDbESNgUTBKWQM3FIbETqIFVpTMWvqysywjkiFJFFpbgrMi9tjffGj4T/q21dO39rWqe3tGO/hh5fYfL4rvip18MFXdsbnusCPDeo5IBClJ7bkbMQvG8t8GhkOx4a2wFGKoHYEQUMOzvcdd9aVafYcC33HrsjQE1sC0dFMMV6NH7+8M26et37w1/k8azpyOSsA+vp3znng6WO7nt7q0lMbfEkSldH4FFW4IBVzb2OIAyxKCYNGMdlzGgEYPngc8T0yOJKRMDx2PGBLxaNGFDcSb8+K9g9U9NZW3G9undomN77/mQHY8GHpJ5sPa42f9pxzOpYZDsiIsr1i6R6upsyQyqTFY5RngO4ibK9YMid9DlVgpjPWbe7De3VT8Y4RDKh07w9X7T6BZnwjquMfFVU05bF7SgMuTqpIP0X9tEBcSdhVOwVNeYjqOFEFMr4x+wZh84HoJtW7UoY3Fs/efSxZWExErHyZlgAJUMAwX8ssyyZkZk2rvpK4arKfrKlWEZme2cT1Dcp8LVNQw8T6a8CEKuw9mszjpU0LzK4dpYv6i2TEiFP90v1KFYSrsyH3NEYE/QOUBorUt0zDBClcnFSVEEFjh1hDfcs0ouGQVN9x7mmMyNWGYyAce1cVa43rL4vduDe+xDtUiOcUIrB2nPdRhWszEdfXxIiA+pZSoURSrlA7YyrGGrRStS9VlyZ7TiPFQwPExZCMbxFVVtZUsKqsKwZjDlOt/lWIoK8QzfWGI5rKMRgjnKyqEXi5FPBWOcV5qYQFfsIFaZA4obC3n8z0OoKGLJo4xLcU9h1FEofzPN4vClsjy2cVy6AazATMGAPlBIZjmibyxpECx9XwZujz/FBA5ECMwUMp7j9GMCVDprmO4X39eM4hniFyyvNDAW+GPsfVnHoQqOIBkw04FnjgnE6Kbh8IgPmphEYLNknoxcO2TCc8Mki57wRm1nQOqcWLExq9qmwwcndSwxQCC+mUOWaa6/099T4kTmUybyhQAdr8hJQ6Ntoa1jeeybb9BXS4jA6V2XFwkNennsUHkiHlHG1+QgUmtV4E4kSp92Fa1uz22s4z3U1dhJpoICLKSZkA1VSsE0edKI8OpBloqOXAngINLmbxzKpoz4kKHw0P0tdQz4fHlcXpmDqpVsWJRokISZLYprS6i2emNxqWr/h89lSzNWNU3fjCNUYWeHYoYHMlxRd9Q4RxQsF4HAiFvaFQMB6lMOZg7xDdlRTPDgVjrXkSjzofpaXR9KRyjVuMSN5dODN4qaUeKUZOv6IxECGECDWiWM+QEuFwRdgWe2yvePRVhJQRjFeVCRGiyawHShV1M2vhwhnBP0ReDQ3A8iuyTy86Q8KoHBtr5Suhk5HjqLbflMBBZ9k4qHQPKYecJSVVnjtJ/iuetKKlUmwumo5buSjzFIDp6MhZWfbuvqvP85+c14AZLLvktLlJtT/EnmXbkZBtR0Jir1p4TntHYDjSpCWr5pq5/lq5+YNtHbmcNVu3VgeDG649o33FebbXlSpWRSbFwkSveFI9X6NvVd6IC4cic8M8O7Dq+jPuV6qDkMnncQu25USu+PfRVZfX337L+VaOHA3dZKGYSMrkqTaRPE+072iY3DzfmlWX1d4lV71xsDOXM/k8zgCs7uxMNrQv8Wbf8eG/fnRpzb2r5luvrz90YsR9XThOR0bAWHG9/WFy4xyTWn1J+qHWuz/u3NC+xBsdz8fa79J8V9zevsS7/L7Nj99xVfa+2xZYOzhQNsWKxp6Vr2TH6UgAzwqlmHjgWGhyrda748rsQ1ff/8kj7SPT98my42h0edj95GU/+NvHQ79ftyM++/OCkMl4cdoXY6pDDBMxV+3MgoIrVdSVSrHXklVWzrdHV11a8/P5d29am8thOzs59WIySmOrWdfVZ61/68TDr+0s3b6pF3/fIIQI1hpnjagZ8Z86iJ1Kkjjjo8yshYum45a3pp9b+d3aB2XZu/tOtR+eejk96YL+84rzX+su/rR7f2Xl50fj8/uL4hWiakuFamOp92FaWpM50+yuhTP8V5a1ZZ4Jbvmge+Jb31gBGFnPV+fMKGBU2z3+vn7hp/vLi3pPVGYPlbVZBakNbH9zndlzwbmpzambVnwiko8AcjlsWxuaz09e4gH+D7e2Z0fYaHjAAAAAAElFTkSuQmCC">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Arlet — Autumn Court Character Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@600;700&family=Cinzel+Decorative:wght@700;900&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#f2e7c9;
+  --parchment-2:#e9d9ac;
+  --parchment-shadow:#d8c48c;
+  --gold-pale:#f0dc9e;
+  --gold-pale-2:#e6c476;
+  --gold-pale-3:#dcb85f;
+  --ink:#3a2418;
+  --ink-soft:#5b402c;
+  --rust:#b8541f;
+  --rust-dark:#8a3c14;
+  --forest:#3e5a3f;
+  --forest-dark:#2b4029;
+  --gold:#b9862f;
+  --gold-light:#e0b45c;
+  --maroon:#6d2f2b;
+  --line: rgba(58,36,24,0.22);
+
+  --bg-deep:#152018;
+  --bg-deep-2:#1c2a20;
+  --bg-line: rgba(224,180,92,0.10);
+  --cream:#f2e7c9;
+  --cream-soft:#d9cfa8;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  font-family:'EB Garamond', Georgia, 'Times New Roman', serif;
+  color:var(--ink);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  background:
+    radial-gradient(ellipse at 15% -10%, rgba(184,84,31,0.16), transparent 50%),
+    radial-gradient(ellipse at 90% 10%, rgba(185,134,47,0.10), transparent 45%),
+    radial-gradient(ellipse at 50% 110%, rgba(184,84,31,0.10), transparent 55%),
+    linear-gradient(180deg, var(--bg-deep-2), var(--bg-deep) 40%, #101a13 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+  padding:0 0 48px 0;
+  position:relative;
+}
+/* subtle paper/foliage texture via layered gradients */
+body::before{
+  content:"";
+  position:fixed; inset:0; pointer-events:none; z-index:0;
+  background-image:
+    repeating-linear-gradient(90deg, var(--bg-line) 0px, transparent 1px, transparent 3px),
+    repeating-linear-gradient(0deg, var(--bg-line) 0px, transparent 1px, transparent 3px);
+  opacity:0.5;
+}
+.wrap{max-width:920px; margin:0 auto; padding:20px 16px 0; position:relative; z-index:1;}
+
+/* ---------- Header / masthead ---------- */
+.masthead{
+  position:relative;
+  text-align:center;
+  padding:22px 10px 26px;
+  margin-bottom:18px;
+}
+.leaf-corner{
+  position:absolute; width:54px; height:54px; opacity:0.75;
+}
+.leaf-corner.tl{ top:2px; left:-4px; transform:rotate(-15deg);}
+.leaf-corner.tr{ top:2px; right:-4px; transform:rotate(15deg) scaleX(-1);}
+.crest{
+  font-family:'Cinzel Decorative', Georgia, serif;
+  font-weight:900;
+  letter-spacing:0.06em;
+  font-size:12px;
+  color:var(--gold-light);
+  text-transform:uppercase;
+  opacity:0.9;
+}
+.charname{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif;
+  font-weight:700;
+  font-size:clamp(38px,7vw,56px);
+  color:var(--gold-light);
+  margin:2px 0 4px;
+  text-shadow:0 2px 18px rgba(184,84,31,0.35), 0 1px 0 rgba(0,0,0,0.3);
+}
+.charname[contenteditable="true"]:focus{outline:2px dashed var(--rust); outline-offset:4px; border-radius:4px;}
+.subtitle{
+  font-size:16px; color:var(--cream-soft); font-style:italic;
+}
+.subtitle input{
+  font-family:'EB Garamond', Georgia, 'Times New Roman', serif; font-style:italic; font-size:16px; color:var(--cream-soft);
+  background:transparent; border:none; text-align:center; border-bottom:1px dotted transparent;
+  width:auto; min-width:40px;
+}
+.subtitle input:focus{outline:none; border-bottom:1px dotted var(--gold);}
+.divider{
+  display:flex; align-items:center; gap:10px; justify-content:center; margin-top:10px;
+  color:var(--gold); font-size:13px;
+}
+.divider .line{height:1px; width:70px; background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+
+/* ---------- Storage unavailable banner ---------- */
+.storage-banner{
+  max-width:640px; margin:0 auto 16px; padding:12px 18px; border-radius:8px;
+  background:linear-gradient(180deg, rgba(109,47,43,0.92), rgba(109,47,43,0.85));
+  border:1.5px solid var(--gold);
+  color:var(--gold-light);
+  font-size:14px; line-height:1.5; text-align:center;
+  box-shadow:0 4px 16px rgba(0,0,0,0.3);
+}
+.storage-banner strong{color:#fff;}
+.storage-banner-info{
+  background:linear-gradient(180deg, rgba(43,64,41,0.92), rgba(43,64,41,0.85));
+}
+
+/* ---------- Tabs ---------- */
+.tabs{
+  display:flex; gap:6px; flex-wrap:wrap; justify-content:center;
+  margin-bottom:20px; position:sticky; top:0; z-index:5; padding:10px 0;
+  background:linear-gradient(var(--bg-deep) 78%, transparent);
+}
+.tab-btn{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; font-size:15px; letter-spacing:0.03em;
+  padding:8px 16px; border-radius:3px 3px 0 0;
+  background:var(--gold-pale-2); color:var(--ink-soft);
+  border:1px solid var(--line); border-bottom:none;
+  cursor:pointer; transition:all .15s ease;
+  text-transform:uppercase;
+}
+.tab-btn:hover{background:var(--gold-light); color:var(--ink);}
+.tab-btn.active{
+  background:var(--rust); color:var(--gold-light); border-color:var(--rust-dark);
+  box-shadow:0 -2px 6px rgba(184,84,31,0.35);
+}
+.tabpanel{display:none;}
+.tabpanel.active{display:block; animation:fadeIn .25s ease;}
+@keyframes fadeIn{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);}}
+
+/* ---------- Cards ---------- */
+.card{
+  background:linear-gradient(180deg, rgba(240,220,158,0.95), rgba(230,196,118,0.88));
+  border:1px solid rgba(184,84,31,0.25);
+  border-radius:8px;
+  padding:16px 18px;
+  margin-bottom:16px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.35), inset 0 0 0 1px rgba(255,255,255,0.35);
+  position:relative;
+}
+.card-title{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; font-size:15px;
+  letter-spacing:0.09em; text-transform:uppercase; color:var(--rust-dark);
+  margin:0 0 12px; padding-bottom:6px; border-bottom:1px solid var(--line);
+  display:flex; align-items:center; justify-content:space-between;
+}
+.grid{display:grid; gap:12px;}
+.grid-2{grid-template-columns:1fr 1fr;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-6{grid-template-columns:repeat(6,1fr);}
+@media(max-width:640px){.grid-6{grid-template-columns:repeat(3,1fr);} .grid-3{grid-template-columns:1fr 1fr;}}
+
+label{
+  display:block; font-size:11px; letter-spacing:0.06em; text-transform:uppercase;
+  color:var(--ink-soft); margin-bottom:3px; font-family:'EB Garamond', Georgia, 'Times New Roman', serif; font-weight:600;
+}
+input[type=text], input[type=number], textarea, select{
+  width:100%; font-family:'EB Garamond', Georgia, 'Times New Roman', serif; font-size:15px; color:var(--ink);
+  background:rgba(255,255,255,0.4); border:1px solid var(--line); border-radius:4px;
+  padding:6px 8px;
+}
+textarea{resize:vertical; min-height:70px; line-height:1.4;}
+input:focus, textarea:focus, select:focus{outline:none; border-color:var(--rust); background:rgba(255,255,255,0.7);}
+
+/* ---------- Ability score blocks ---------- */
+.ability-box{
+  text-align:center; border:2px solid var(--gold); border-radius:12px; padding:10px 6px 8px;
+  background:radial-gradient(circle at 50% 0%, rgba(224,180,92,0.18), transparent 70%);
+}
+.ability-name{font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; font-size:12px; letter-spacing:0.08em; color:var(--forest-dark);}
+.ability-score{
+  width:52px; text-align:center; font-size:24px; font-weight:600; margin:4px auto 2px;
+  border:none; background:transparent; color:var(--maroon); font-family:'Cormorant SC', Georgia, 'Times New Roman', serif;
+}
+.ability-mod{
+  display:inline-block; min-width:36px; padding:2px 6px; border-radius:20px;
+  background:var(--forest); color:var(--gold-light); font-size:13px; font-weight:600;
+}
+
+/* ---------- Stat pills (AC/Init/Speed/etc) ---------- */
+.pill{
+  text-align:center; border:1.5px solid var(--rust); border-radius:10px; padding:8px 4px;
+  background:rgba(255,255,255,0.3);
+}
+.pill .val{font-size:22px; font-weight:700; color:var(--rust-dark); font-family:'Cormorant SC', Georgia, 'Times New Roman', serif;}
+.pill .val input{width:100%; text-align:center; border:none; background:transparent; font-size:22px; font-weight:700; color:var(--rust-dark); font-family:'Cormorant SC', Georgia, 'Times New Roman', serif;}
+.pill .lbl{font-size:10px; text-transform:uppercase; letter-spacing:0.05em; color:var(--ink-soft);}
+
+/* ---------- HP tracker ---------- */
+.hp-row{display:flex; align-items:center; gap:14px; justify-content:center; flex-wrap:wrap;}
+.hp-block{text-align:center;}
+.hp-block .lbl{font-size:10px; text-transform:uppercase; color:var(--ink-soft); letter-spacing:0.05em;}
+.hp-big{font-size:34px; font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; color:var(--maroon);}
+.hp-big input{width:70px; text-align:center; border:none; background:transparent; font-size:34px; font-weight:700; color:var(--maroon); font-family:'Cormorant SC', Georgia, 'Times New Roman', serif;}
+.stepper{display:flex; gap:4px; justify-content:center; margin-top:4px;}
+.stepper button{
+  width:26px; height:26px; border-radius:50%; border:1px solid var(--rust); background:var(--gold-pale);
+  color:var(--rust-dark); font-weight:700; cursor:pointer; font-size:14px; line-height:1;
+}
+.stepper button:hover{background:var(--rust); color:#fff;}
+.hp-bar-outer{width:100%; height:10px; background:rgba(58,36,24,0.15); border-radius:6px; overflow:hidden; margin-top:6px;}
+.hp-bar-inner{height:100%; background:linear-gradient(90deg,var(--forest),var(--gold-light)); transition:width .3s ease;}
+.hp-apply{
+  display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:12px;
+}
+.hp-amount-input{
+  width:100px; text-align:center; font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-size:18px; font-weight:700;
+  color:var(--ink); background:rgba(255,255,255,0.5); border:1.5px solid var(--line); border-radius:6px; padding:6px 8px;
+}
+.hp-amount-input::-webkit-inner-spin-button, .hp-amount-input::-webkit-outer-spin-button{opacity:0.6;}
+.hp-amount-input{-moz-appearance:textfield;}
+.btn-hp{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; letter-spacing:0.03em; text-transform:uppercase;
+  border:none; border-radius:6px; padding:8px 16px; cursor:pointer; font-size:14px; transition:transform .1s ease, filter .15s ease;
+}
+.btn-hp:active{transform:translateY(1px);}
+.btn-damage{background:var(--maroon); color:var(--gold-light);}
+.btn-damage:hover{filter:brightness(1.15);}
+.btn-heal{background:var(--forest); color:var(--gold-light);}
+.btn-heal:hover{filter:brightness(1.15);}
+
+/* ---------- Rest buttons ---------- */
+.rest-row{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
+.btn-rest{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; letter-spacing:0.04em; text-transform:uppercase;
+  border:2px solid var(--gold); border-radius:8px; padding:10px 22px; cursor:pointer; font-size:15px;
+  background:linear-gradient(180deg, rgba(255,255,255,0.15), rgba(0,0,0,0.05));
+  transition:transform .1s ease, filter .15s ease;
+}
+.btn-rest:active{transform:translateY(1px);}
+.btn-rest-short{color:var(--forest-dark); background:linear-gradient(180deg, var(--gold-pale), var(--gold-pale-2));}
+.btn-rest-short:hover{filter:brightness(1.08);}
+.btn-rest-long{color:var(--gold-light); background:linear-gradient(180deg, var(--forest), var(--forest-dark));}
+.btn-rest-long:hover{filter:brightness(1.15);}
+
+/* ---------- Manual save footer ---------- */
+.footer-save{
+  text-align:center; margin-top:8px; padding:18px 10px 6px;
+}
+.footer-btn-row{
+  display:flex; gap:10px; justify-content:center; flex-wrap:wrap; align-items:center;
+}
+.btn-manual-save{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; letter-spacing:0.05em; text-transform:uppercase;
+  border:2px solid var(--gold); border-radius:8px; padding:12px 30px; cursor:pointer; font-size:16px;
+  background:linear-gradient(180deg, var(--rust), var(--rust-dark)); color:var(--gold-light);
+  box-shadow:0 4px 14px rgba(0,0,0,0.3);
+  transition:transform .1s ease, filter .15s ease;
+}
+.btn-manual-save:hover{filter:brightness(1.12);}
+.btn-manual-save:active{transform:translateY(1px);}
+.btn-manual-save.just-saved{background:linear-gradient(180deg, var(--forest), var(--forest-dark));}
+.btn-backup{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; letter-spacing:0.04em; text-transform:uppercase;
+  border:1.5px solid var(--gold); border-radius:8px; padding:10px 18px; cursor:pointer; font-size:14px;
+  background:var(--gold-pale-2); color:var(--forest-dark);
+  transition:transform .1s ease, filter .15s ease;
+}
+.btn-backup:hover{filter:brightness(1.08);}
+.btn-backup:active{transform:translateY(1px);}
+.ios-install-help{
+  display:none; max-width:480px; margin:12px auto 0; padding:12px 16px; border-radius:8px;
+  background:rgba(43,64,41,0.85); border:1.5px solid var(--gold); color:var(--gold-light);
+  font-size:13.5px; line-height:1.5; text-align:left;
+}
+.ios-install-help.show{display:block;}
+.ios-install-help strong{color:#fff;}
+
+/* ---------- Skills / saves list ---------- */
+.trait-row{
+  display:flex; align-items:center; gap:10px; padding:5px 4px; border-bottom:1px dashed var(--line);
+  font-size:14.5px;
+}
+.trait-row:last-child{border-bottom:none;}
+.dot{
+  width:16px; height:16px; border-radius:50%; border:1.5px solid var(--forest); flex:0 0 auto;
+  cursor:pointer; background:transparent; position:relative;
+}
+.dot.on{background:var(--forest);}
+.dot.on::after{content:"✦"; position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:9px; color:var(--gold-light);}
+.trait-mod{
+  width:34px; text-align:center; font-weight:700; color:var(--rust-dark); font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-size:16px;
+}
+.trait-name{flex:1;}
+.trait-abbr{font-size:11px; color:var(--ink-soft); text-transform:uppercase; width:34px;}
+
+/* ---------- Dice pool trackers (fey energy, wild shape, lucky) ---------- */
+.pool{display:flex; gap:8px; flex-wrap:wrap; align-items:center;}
+.pool-die{
+  width:34px; height:34px; border-radius:8px; border:2px solid var(--rust);
+  background:var(--gold-light); cursor:pointer; display:flex; align-items:center; justify-content:center;
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; color:var(--maroon); transition:all .15s ease;
+}
+.pool-die.spent{background:transparent; color:var(--line); border-color:var(--line);}
+.pool-die:hover{transform:translateY(-2px);}
+.reset-link{font-size:12px; color:var(--forest-dark); cursor:pointer; text-decoration:underline; margin-left:8px;}
+
+/* ---------- Buttons ---------- */
+.btn{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; letter-spacing:0.04em; text-transform:uppercase;
+  background:var(--forest); color:var(--gold-light); border:none; border-radius:5px; padding:7px 14px;
+  cursor:pointer; font-size:13px;
+}
+.btn:hover{background:var(--forest-dark);}
+.btn.ghost{background:transparent; border:1px solid var(--rust); color:var(--rust-dark);}
+.btn.ghost:hover{background:var(--rust); color:var(--gold-light);}
+.btn.small{padding:4px 9px; font-size:11px;}
+
+/* ---------- Tables (weapons, equipment, spells) ---------- */
+table{width:100%; border-collapse:collapse; font-size:14px;}
+th{
+  text-align:left; font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-size:11px; letter-spacing:0.06em;
+  text-transform:uppercase; color:var(--ink-soft); border-bottom:1px solid var(--line); padding:4px 6px;
+}
+td{padding:4px 6px; border-bottom:1px dashed var(--line); vertical-align:middle;}
+td input, td select{background:transparent; border:none; padding:3px 4px; font-size:14px;}
+td input:focus{background:rgba(255,255,255,0.6); border-radius:3px;}
+.editable-cell{
+  display:inline-block; min-width:12px; padding:3px 4px; border-radius:3px;
+  outline:none; cursor:text;
+}
+.editable-cell:focus{background:rgba(255,255,255,0.6); box-shadow:0 0 0 1px var(--rust) inset;}
+.editable-cell:empty::before{content:attr(data-f); color:var(--ink-soft); opacity:0.45; text-transform:capitalize;}
+.row-del{color:var(--maroon); cursor:pointer; font-size:15px; opacity:0.55;}
+.row-del:hover{opacity:1;}
+
+.checkbox-native{width:16px; height:16px; accent-color:var(--forest);}
+
+/* ---------- Spell level groups ---------- */
+.spell-level-header{
+  display:flex; align-items:center; justify-content:space-between; margin:14px 0 6px;
+}
+.spell-level-header h4{
+  margin:0; font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; color:var(--forest-dark); font-size:17px; letter-spacing:0.03em;
+}
+.slot-tracker{display:flex; gap:5px;}
+.slot-circle{
+  width:18px; height:18px; border-radius:50%; border:2px solid var(--gold); cursor:pointer;
+}
+.slot-circle.used{background:var(--gold);}
+
+/* ---------- small helpers ---------- */
+.muted{color:var(--ink-soft); font-size:12.5px;}
+.flex-between{display:flex; align-items:center; justify-content:space-between; gap:8px;}
+.save-indicator{
+  position:fixed; bottom:14px; right:14px; font-size:11px; color:var(--forest-dark);
+  background:var(--gold-pale-2); border:1px solid var(--line); padding:5px 10px; border-radius:20px;
+  opacity:0; transition:opacity .4s ease; z-index:20; font-family:'EB Garamond', Georgia, 'Times New Roman', serif;
+}
+.save-indicator.show{opacity:0.92;}
+textarea.appearance-box{min-height:100px;}
+.currency-row{display:flex; gap:8px; flex-wrap:wrap;}
+.currency-item{flex:1; min-width:60px; text-align:center;}
+.currency-item input{text-align:center;}
+
+/* ---------- Spell info button + modal ---------- */
+.info-btn{
+  width:22px; height:22px; border-radius:50%; border:1.5px solid var(--forest);
+  background:rgba(62,90,63,0.08); color:var(--forest-dark); cursor:pointer;
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; font-size:13px; line-height:1;
+  display:inline-flex; align-items:center; justify-content:center; flex:0 0 auto;
+}
+.info-btn:hover{background:var(--forest); color:var(--gold-light);}
+.modal-overlay{
+  position:fixed; inset:0; background:rgba(16,26,19,0.72); backdrop-filter:blur(2px);
+  display:none; align-items:center; justify-content:center; z-index:100; padding:20px;
+}
+.modal-overlay.show{display:flex;}
+.modal-box{
+  max-width:480px; width:100%; max-height:80vh; overflow-y:auto;
+  background:linear-gradient(180deg, var(--gold-pale), var(--gold-pale-2));
+  border:2px solid var(--gold); border-radius:10px; padding:22px 24px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.5);
+  position:relative;
+}
+.modal-close{
+  position:absolute; top:10px; right:12px; background:none; border:none; cursor:pointer;
+  font-size:20px; color:var(--maroon); line-height:1; font-family:'Cormorant SC', Georgia, 'Times New Roman', serif;
+}
+.modal-close:hover{color:var(--rust);}
+.modal-title{
+  font-family:'Cormorant SC', Georgia, 'Times New Roman', serif; font-weight:700; font-size:26px; color:var(--maroon);
+  margin:0 0 4px; padding-right:24px;
+}
+.modal-meta{
+  font-size:12.5px; color:var(--ink-soft); text-transform:uppercase; letter-spacing:0.04em;
+  margin-bottom:12px; padding-bottom:10px; border-bottom:1px solid var(--line);
+  display:flex; flex-wrap:wrap; gap:4px 14px;
+}
+.modal-meta span b{color:var(--forest-dark); text-transform:none; letter-spacing:0;}
+.modal-desc{font-size:15.5px; line-height:1.55; color:var(--ink);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="masthead">
+    <svg class="leaf-corner tl" viewBox="0 0 64 64" fill="none"><path d="M8 56C8 30 30 8 56 8C56 34 34 56 8 56Z" fill="var(--rust)" opacity="0.75"/><path d="M8 56C24 48 40 32 48 16" stroke="var(--gold-light)" stroke-width="2" opacity="0.8"/></svg>
+    <svg class="leaf-corner tr" viewBox="0 0 64 64" fill="none"><path d="M8 56C8 30 30 8 56 8C56 34 34 56 8 56Z" fill="var(--gold)" opacity="0.75"/><path d="M8 56C24 48 40 32 48 16" stroke="var(--gold-light)" stroke-width="2" opacity="0.8"/></svg>
+    <div class="crest">The Autumn Court · Feywild Royalty</div>
+    <h1 class="charname" id="charName" contenteditable="true" spellcheck="false">Arlet</h1>
+    <div class="subtitle">
+      <input id="species" value="Eladrin Elf"/> · <input id="classLevel" value="Druid 4 / Sorcerer 1"/> · <input id="background" value="Noble"/>
+    </div>
+    <div class="divider"><span class="line"></span>❧<span class="line"></span></div>
+  </div>
+
+  <div class="storage-banner" id="storageBanner" style="display:none;">
+    ⚠ <strong>Auto-save is unavailable in this view.</strong> Your edits will still work for this session, but won't be kept when you leave. Open this sheet through Claude (the chat or the app) to enable saving, or use the Save button below and re-download the file to keep a copy.
+  </div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab-btn active" data-tab="combat">Combat</button>
+    <button class="tab-btn" data-tab="skills">Skills</button>
+    <button class="tab-btn" data-tab="spells">Spells</button>
+    <button class="tab-btn" data-tab="gear">Gear</button>
+    <button class="tab-btn" data-tab="notes">Notes &amp; Lore</button>
+  </div>
+
+  <!-- ================= COMBAT ================= -->
+  <div class="tabpanel active" id="tab-combat">
+    <div class="card">
+      <div class="grid grid-6">
+        <div class="pill"><div class="lbl">Armor Class</div><div class="val"><input id="ac" type="text" value="16"></div></div>
+        <div class="pill"><div class="lbl">Initiative</div><div class="val"><input id="initiative" type="text" value="+3"></div></div>
+        <div class="pill"><div class="lbl">Speed</div><div class="val"><input id="speed" type="text" value="30 ft"></div></div>
+        <div class="pill"><div class="lbl">Prof. Bonus</div><div class="val"><input id="profBonus" type="text" value="+3"></div></div>
+        <div class="pill"><div class="lbl">Passive Perc.</div><div class="val"><input id="passivePerception" type="text" value="16"></div></div>
+        <div class="pill"><div class="lbl">Hit Dice</div><div class="val"><input id="hitDice" type="text" value="4d8+1d6"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Rest</div>
+      <div class="rest-row">
+        <button class="btn-rest btn-rest-short" onclick="takeShortRest()">🌙 Short Rest</button>
+        <button class="btn-rest btn-rest-long" onclick="takeLongRest()">🔥 Long Rest</button>
+      </div>
+      <div class="muted" style="margin-top:8px; text-align:center;">Short rest restores Wild Shape uses. Long rest restores Wild Shape, Fey Energy, Lucky Points, spell slots, and hit points.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Hit Points</div>
+      <div class="hp-row">
+        <div class="hp-block">
+          <div class="lbl">Max HP</div>
+          <div class="hp-big"><input id="hpMax" type="text" value="32"></div>
+        </div>
+        <div class="hp-block">
+          <div class="lbl">Current HP</div>
+          <div class="hp-big"><input id="hpCurrent" type="text" value="32"></div>
+        </div>
+        <div class="hp-block">
+          <div class="lbl">Temp HP</div>
+          <div class="hp-big"><input id="hpTemp" type="text" value="0"></div>
+        </div>
+      </div>
+      <div class="hp-apply">
+        <input type="number" id="hpAmount" class="hp-amount-input" placeholder="Amount" min="0" inputmode="numeric">
+        <button class="btn-hp btn-damage" onclick="applyDamage()">⚔ Damage</button>
+        <button class="btn-hp btn-heal" onclick="applyHeal()">✚ Heal</button>
+      </div>
+      <div class="hp-bar-outer"><div class="hp-bar-inner" id="hpBar" style="width:100%"></div></div>
+      <div class="flex-between" style="margin-top:10px;">
+        <div class="muted">Death Saves</div>
+        <div style="display:flex; gap:14px;">
+          <div>Success <span id="dsSuccess" style="display:inline-flex; gap:3px; margin-left:4px;"></span></div>
+          <div>Failure <span id="dsFail" style="display:inline-flex; gap:3px; margin-left:4px;"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Saving Throws</div>
+      <div id="savesList"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Weapon Attacks &amp; Cantrips <button class="btn small" onclick="addWeaponRow()">+ Add</button></div>
+      <table>
+        <thead><tr><th>Name</th><th>Hit</th><th>Damage/Type</th><th>Notes</th><th></th></tr></thead>
+        <tbody id="weaponTable"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Spell Slots</div>
+      <div class="grid grid-3">
+        <div>
+          <div class="muted" style="margin-bottom:4px;">1st Level</div>
+          <div class="slot-tracker" id="slotsCombat1"></div>
+        </div>
+        <div>
+          <div class="muted" style="margin-bottom:4px;">2nd Level</div>
+          <div class="slot-tracker" id="slotsCombat2"></div>
+        </div>
+        <div>
+          <div class="muted" style="margin-bottom:4px;">3rd Level</div>
+          <div class="slot-tracker" id="slotsCombat3"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Damage Spells <span class="muted" style="text-transform:none; letter-spacing:0;">pulled from your prepared spell lists</span></div>
+      <table>
+        <thead><tr><th>Name</th><th>Lvl</th><th>Damage</th><th>At Higher Levels</th></tr></thead>
+        <tbody id="damageSpellTable"></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <div class="grid grid-2">
+        <div>
+          <div class="card-title" style="border:none; margin-bottom:6px;">Fey Energy Pool <span class="muted">(4d6 · Balm of the Summer Court)</span></div>
+          <div class="pool" id="feyPool"></div>
+        </div>
+        <div>
+          <div class="card-title" style="border:none; margin-bottom:6px;">Wild Shape Uses <span class="muted">(2/short rest)</span></div>
+          <div class="pool" id="wildShapePool"></div>
+          <div class="card-title" style="border:none; margin:14px 0 6px;">Lucky Points <span class="muted">(3/long rest)</span></div>
+          <div class="pool" id="luckyPool"></div>
+        </div>
+      </div>
+      <div style="margin-top:10px;">
+        <label style="display:inline-flex; align-items:center; gap:8px; cursor:pointer;">
+          <input type="checkbox" class="checkbox-native" id="inspiration"> Heroic Inspiration
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SKILLS ================= -->
+  <div class="tabpanel" id="tab-skills">
+    <div class="card">
+      <div class="card-title">Ability Scores</div>
+      <div class="grid grid-6" id="abilityGrid"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Skills <span class="muted" style="text-transform:none; letter-spacing:0;">click the dot to toggle proficiency</span></div>
+      <div id="skillsList"></div>
+    </div>
+  </div>
+
+  <!-- ================= SPELLS ================= -->
+  <div class="tabpanel" id="tab-spells">
+    <div class="card">
+      <div class="grid grid-3">
+        <div class="pill"><div class="lbl">Casting Ability</div><div class="val" style="font-size:16px;">WIS / CHA</div></div>
+        <div class="pill"><div class="lbl">Spell Save DC</div><div class="val" style="font-size:16px;">14 / 16</div></div>
+        <div class="pill"><div class="lbl">Spell Attack</div><div class="val" style="font-size:16px;">+6 / +7</div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Cantrips</div>
+      <table><thead><tr><th>Name</th><th>Range</th><th>Notes</th><th></th><th></th></tr></thead>
+      <tbody id="cantripTable"></tbody></table>
+      <button class="btn small" style="margin-top:8px;" onclick="addSpellRow('cantripTable')">+ Add Cantrip</button>
+    </div>
+
+    <div class="card">
+      <div class="spell-level-header">
+        <h4>1st Level</h4>
+        <div class="slot-tracker" id="slots1"></div>
+      </div>
+      <table><thead><tr><th>Prep</th><th>Name</th><th>Range</th><th>Notes</th><th></th><th></th></tr></thead>
+      <tbody id="lvl1Table"></tbody></table>
+      <button class="btn small" style="margin-top:8px;" onclick="addSpellRow('lvl1Table', true)">+ Add Spell</button>
+    </div>
+
+    <div class="card">
+      <div class="spell-level-header">
+        <h4>2nd Level</h4>
+        <div class="slot-tracker" id="slots2"></div>
+      </div>
+      <table><thead><tr><th>Prep</th><th>Name</th><th>Range</th><th>Notes</th><th></th><th></th></tr></thead>
+      <tbody id="lvl2Table"></tbody></table>
+      <button class="btn small" style="margin-top:8px;" onclick="addSpellRow('lvl2Table', true)">+ Add Spell</button>
+    </div>
+
+    <div class="card">
+      <div class="spell-level-header">
+        <h4>3rd Level</h4>
+        <div class="slot-tracker" id="slots3"></div>
+      </div>
+      <table><thead><tr><th>Prep</th><th>Name</th><th>Range</th><th>Notes</th><th></th><th></th></tr></thead>
+      <tbody id="lvl3Table"></tbody></table>
+      <button class="btn small" style="margin-top:8px;" onclick="addSpellRow('lvl3Table', true)">+ Add Spell</button>
+    </div>
+  </div>
+
+  <!-- ================= GEAR ================= -->
+  <div class="tabpanel" id="tab-gear">
+    <div class="card">
+      <div class="card-title">Currency</div>
+      <div class="currency-row">
+        <div class="currency-item"><label>CP</label><input type="text" id="cp" value="0"></div>
+        <div class="currency-item"><label>SP</label><input type="text" id="sp" value="0"></div>
+        <div class="currency-item"><label>EP</label><input type="text" id="ep" value="0"></div>
+        <div class="currency-item"><label>GP</label><input type="text" id="gp" value="107"></div>
+        <div class="currency-item"><label>PP</label><input type="text" id="pp" value="0"></div>
+      </div>
+      <div class="grid grid-3" style="margin-top:12px;">
+        <div><label>Weight Carried</label><input type="text" id="weightCarried" value="254 lb"></div>
+        <div><label>Encumbered At</label><input type="text" id="encumbered" value="165 lb"></div>
+        <div><label>Push/Drag/Lift</label><input type="text" id="pushDrag" value="330 lb"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Equipment <button class="btn small" onclick="addGearRow()">+ Add Item</button></div>
+      <table><thead><tr><th>Item</th><th>Qty</th><th>Weight</th><th></th></tr></thead>
+      <tbody id="gearTable"></tbody></table>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Attuned Magic Items <button class="btn small" onclick="addAttunedRow()">+ Add</button></div>
+      <table><thead><tr><th>Item</th><th>Notes</th><th></th></tr></thead>
+      <tbody id="attunedTable"></tbody></table>
+    </div>
+  </div>
+
+  <!-- ================= NOTES ================= -->
+  <div class="tabpanel" id="tab-notes">
+    <div class="card">
+      <div class="card-title">Identity</div>
+      <div class="grid grid-3">
+        <div><label>Alignment</label><input type="text" id="alignment" value="Chaotic Good"></div>
+        <div><label>Faith</label><input type="text" id="faith" value="Melora"></div>
+        <div><label>Age</label><input type="text" id="age" value="75"></div>
+        <div><label>Size</label><input type="text" id="size" value="Medium"></div>
+        <div><label>Height</label><input type="text" id="height" value="5'9&quot;"></div>
+        <div><label>Weight</label><input type="text" id="weight" value="150 lb"></div>
+        <div><label>Eyes</label><input type="text" id="eyes" value="Hazel"></div>
+        <div><label>Hair</label><input type="text" id="hair" value="Mahogany Brown"></div>
+        <div><label>Skin</label><input type="text" id="skin" value="Fair"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Personality</div>
+      <div class="grid grid-2">
+        <div><label>Personality Traits</label><textarea id="pTraits">Despite my noble birth, I do not place myself above other folk. We all have the same blood. My favor, once lost, is lost forever.</textarea></div>
+        <div><label>Ideals</label><textarea id="pIdeals">Family. Blood runs thicker than water. (Any)</textarea></div>
+        <div><label>Bonds</label><textarea id="pBonds">Nothing is more important than the other members of my family, both blood and found.</textarea></div>
+        <div><label>Flaws</label><textarea id="pFlaws">By my words and actions, I often bring shame to my family. It's not that I try. I'm just dumb.</textarea></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Allies &amp; Organizations</div>
+      <textarea id="allies" style="min-height:100px;">=== Allies ===
+Queen Annona (mother)
+King Radley (father)
+
+=== Organizations ===
+The Autumn Court of the Feywild
+Feywild Royalty</textarea>
+    </div>
+    <div class="card">
+      <div class="card-title">Character Appearance</div>
+      <textarea id="appearance" class="appearance-box">Arlet's long ears peak out from a shaggy mop of mahogany brown hair, angled fringe dancing in front of her large kind eyes. She dons green leather armor with gold filagree under her dark brown traveling cloak. Her brown leather pants are adorned with the same gold leaf pattern. Her matching boots show no scuffs or wear and threaten to give away her station.</textarea>
+    </div>
+    <div class="card">
+      <div class="card-title">Backstory</div>
+      <textarea id="backstory" style="min-height:220px;">Arlet was born lucky. She was born into a kind and loving family in the best place in the world. She was born a princess who had handed everything she ever could have wanted. She traveled the feywild with her family, visiting the courts of her aunts Aspen and Aurora. While she loved the travel, she never found a place quite like home. The autumn court of the feywild was full of inviting reds and oranges. The smell of spice and cloves travels on the breeze as the gentle crunch of leaves echos under your boots as you walk to the shores of the Amber Bay. The feasts and the parties were never ending, with some spirits coexisting with their descendants from generations ago.
+
+While the life was as good as anyone could ever want, Arlet was not content. She wanted to see the world. Not just her plane, but the material plane as well. Arlet spoke with her mother and was denied leave to satisfy her wanderlust before she took her rightful place in court alongside her parents. Not being very bright, she kept her first name but adopted the surname Autumn and struck out on her own. She went to the local tavern, Bittersweet Birch, and tried to blend in, her traveling cloak hiding her face. She was lamenting to the goblin bartender that she didn't even know how to get to the material plane when a tall athletic fire genasi approached her. He told her that he was going to the material plane and asked if she would like to come along. Being naive and trusting, Arlet agreed to go with him. They passed through an elemental portal and arrived in a small settlement. She had finally made it away from home. She was on the material plane finally.</textarea>
+    </div>
+    <div class="card">
+      <div class="card-title">Features &amp; Traits</div>
+      <textarea id="features" style="min-height:260px;">=== DRUID FEATURES ===
+Wild Shape — assume the shape of a beast you've seen before, twice per short rest. Stay in beast form 2 hours.
+Druid Circle: Circle of Dreams — Balm of the Summer Court (4d6 Fey Energy Pool, bonus action heal + temp HP)
+Wild Shape Improvement
+
+=== SORCERER FEATURES ===
+Core Sorcerer Traits, Spellcasting, Innate Sorcery
+
+=== ELADRIN (VARIANT) SPECIES TRAITS ===
+Darkvision 60 ft. · Keen Senses (Perception proficiency) · Fey Ancestry (advantage vs charmed, immune to magical sleep) · Trance (4hr meditation) · Fey Step (misty step 1/short rest) · Elf Weapon Training (longsword, shortsword, shortbow, longbow)
+
+=== FEATS ===
+Lucky — 3 luck points per long rest, spend to add/replace a d20 roll.</textarea>
+    </div>
+  </div>
+
+  <div class="footer-save">
+    <div class="footer-btn-row">
+      <button class="btn-manual-save" id="manualSaveBtn" onclick="manualSave()">🍂 Save Character Sheet</button>
+      <button class="btn-backup" onclick="downloadBackup()">⬇ Download Backup</button>
+      <button class="btn-backup" onclick="triggerImportBackup()">⬆ Load Backup</button>
+      <input type="file" id="importFileInput" accept="application/json" style="display:none" onchange="importBackup(this)">
+    </div>
+    <div class="muted" style="margin-top:6px;">Changes save automatically when possible. Download a backup file anytime for a copy that works on any device, in any browser.</div>
+  </div>
+
+  <div class="footer-save" id="appInstallSection">
+    <div class="footer-btn-row">
+      <button class="btn-backup" id="installAppBtn" style="display:none;" onclick="installApp()">📲 Install App</button>
+      <button class="btn-backup" id="iosHelpBtn" style="display:none;" onclick="showIOSInstallHelp()">📲 Add to Home Screen</button>
+    </div>
+    <div class="ios-install-help" id="iosInstallHelp">
+      On an iPhone or iPad: tap the <strong>Share</strong> icon in Safari's toolbar (the square with an arrow), then scroll down and tap <strong>Add to Home Screen</strong>. Arlet will appear as a full-screen app icon, no browser bar included.
+    </div>
+  </div>
+
+</div>
+
+<div class="save-indicator" id="saveIndicator">✦ saved</div>
+
+<div class="modal-overlay" id="spellModal">
+  <div class="modal-box">
+    <button class="modal-close" id="spellModalClose">✕</button>
+    <h3 class="modal-title" id="spellModalName">Spell Name</h3>
+    <div class="modal-meta" id="spellModalMeta"></div>
+    <div class="modal-desc" id="spellModalDesc"></div>
+  </div>
+</div>
+
+<script>
+/* ============ PWA SETUP ============ */
+
+// Manifest is linked statically in <head> as manifest.json (works reliably when hosted, e.g. GitHub Pages).
+// Register a service worker for offline support when this file is served over http(s).
+if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')){
+  window.addEventListener('load', ()=>{
+    navigator.serviceWorker.register('service-worker.js').catch(err=>{
+      console.warn('Service worker registration failed', err);
+    });
+  });
+}
+
+let deferredInstallPrompt = null;
+window.addEventListener('beforeinstallprompt', (e)=>{
+  e.preventDefault();
+  deferredInstallPrompt = e;
+  const btn = document.getElementById('installAppBtn');
+  if(btn) btn.style.display = 'inline-flex';
+});
+function isIOS(){
+  return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+}
+function isStandalone(){
+  return window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+}
+async function installApp(){
+  if(deferredInstallPrompt){
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    const btn = document.getElementById('installAppBtn');
+    if(btn) btn.style.display = 'none';
+  }
+}
+function showIOSInstallHelp(){
+  document.getElementById('iosInstallHelp').classList.toggle('show');
+}
+
+/* ============ DATA MODEL ============ */
+const ABILITIES = [
+  {key:'str', name:'Strength', score:11},
+  {key:'dex', name:'Dexterity', score:16},
+  {key:'con', name:'Constitution', score:13},
+  {key:'int', name:'Intelligence', score:8},
+  {key:'wis', name:'Wisdom', score:16},
+  {key:'cha', name:'Charisma', score:18},
+];
+const SAVES = [
+  {key:'str', name:'Strength', prof:false},
+  {key:'dex', name:'Dexterity', prof:true},
+  {key:'con', name:'Constitution', prof:true},
+  {key:'int', name:'Intelligence', prof:false},
+  {key:'wis', name:'Wisdom', prof:true},
+  {key:'cha', name:'Charisma', prof:false},
+];
+const SKILLS = [
+  {name:'Acrobatics', ab:'dex', prof:false},
+  {name:'Animal Handling', ab:'wis', prof:true},
+  {name:'Arcana', ab:'int', prof:false},
+  {name:'Athletics', ab:'str', prof:false},
+  {name:'Deception', ab:'cha', prof:false},
+  {name:'History', ab:'int', prof:true},
+  {name:'Insight', ab:'wis', prof:false},
+  {name:'Intimidation', ab:'cha', prof:false},
+  {name:'Investigation', ab:'int', prof:false},
+  {name:'Medicine', ab:'wis', prof:false},
+  {name:'Nature', ab:'int', prof:false},
+  {name:'Perception', ab:'wis', prof:true},
+  {name:'Performance', ab:'cha', prof:true},
+  {name:'Persuasion', ab:'cha', prof:true},
+  {name:'Religion', ab:'int', prof:false},
+  {name:'Sleight of Hand', ab:'dex', prof:false},
+  {name:'Stealth', ab:'dex', prof:false},
+  {name:'Survival', ab:'wis', prof:false},
+];
+const WEAPONS = [
+  {name:'Longbow', hit:'+6', dmg:'1d8+3 Piercing', notes:'Martial, Ammunition, Heavy, Range, Two-Handed'},
+  {name:'Longsword', hit:'+3', dmg:'1d8 Slashing', notes:'Martial, Versatile, Sap'},
+  {name:'Primal Savagery', hit:'+6', dmg:'2d10 Acid', notes:'S'},
+  {name:'Fire Bolt', hit:'+7', dmg:'2d10 Fire', notes:'V/S'},
+  {name:'Poison Spray', hit:'+7', dmg:'2d12 Poison', notes:'V/S'},
+  {name:'Unarmed Strike', hit:'+3', dmg:'1 Bludgeoning', notes:''},
+  {name:'Thunderwave', hit:'CON 14', dmg:'2d8 Thunder', notes:'V/S · 1st, Self/15ft cube'},
+  {name:'Magic Missile', hit:'—', dmg:'3×(1d4+1) Force', notes:'V/S · 1st, auto-hit'},
+  {name:'Moonbeam', hit:'CON 14', dmg:'2d10 Radiant', notes:'V/S/M · 2nd, conc.'},
+  {name:'Heat Metal', hit:'CON 14', dmg:'2d8 Fire', notes:'V/S/M · 2nd, conc.'},
+  {name:'Flame Blade', hit:'+6', dmg:'3d6 Fire', notes:'V/S/M · 2nd, bonus action'},
+  {name:'Flaming Sphere', hit:'DEX 14', dmg:'2d6 Fire', notes:'V/S/M · 2nd, conc.'},
+];
+const GEAR = [
+  {name:'Ring of Water Walking', qty:1, weight:'—'},
+  {name:'Sending Stones', qty:1, weight:'—'},
+  {name:'Bag of Holding', qty:1, weight:'5 lb'},
+  {name:'Scale Mail', qty:1, weight:'45 lb'},
+  {name:'Copper necklace locket', qty:1, weight:'—'},
+  {name:'Jenni Penny', qty:1, weight:'—'},
+  {name:'Shortsword', qty:1, weight:'2 lb'},
+  {name:'Longbow', qty:1, weight:'2 lb'},
+  {name:'Clothes, Fine', qty:1, weight:'6 lb'},
+  {name:'Rations (1 day)', qty:10, weight:'20 lb'},
+  {name:'Rope, Hempen (50ft)', qty:1, weight:'10 lb'},
+  {name:'Tinderbox', qty:1, weight:'1 lb'},
+  {name:'Torch', qty:10, weight:'10 lb'},
+  {name:'Waterskin', qty:1, weight:'5 lb'},
+  {name:'Hunting Trap', qty:5, weight:'125 lb'},
+  {name:'Bedroll', qty:1, weight:'7 lb'},
+  {name:'Mess Kit', qty:1, weight:'1 lb'},
+];
+const CANTRIPS = [
+  {name:'Primal Savagery', range:'Self', notes:'S', dmg:'2d10 Acid', scale:'+1 die at char. level 5, 11, 17'},
+  {name:'Spare the Dying', range:'15 ft', notes:'V/S'},
+  {name:'Resistance', range:'Touch', notes:'D:1m, V/S'},
+  {name:'Fire Bolt', range:'120 ft', notes:'V/S', dmg:'2d10 Fire', scale:'+1 die at char. level 5, 11, 17'},
+  {name:'Message', range:'120 ft', notes:'S,M'},
+  {name:'Infestation', range:'30 ft', notes:'V/S/M', dmg:'2d6 Poison', scale:'+1 die at char. level 5, 11, 17'},
+  {name:'Poison Spray', range:'30 ft', notes:'V/S', dmg:'2d12 Poison', scale:'+1 die at char. level 5, 11, 17'},
+];
+const LVL1 = [
+  {name:'Cure Wounds', range:'Touch', notes:'V/S', prep:true},
+  {name:'Animal Friendship', range:'30 ft', notes:'V/S/M', prep:true},
+  {name:'Faerie Fire', range:'60 ft/20 ft cube', notes:'V', prep:true},
+  {name:'Entangle', range:'90 ft/20 ft sq', notes:'V/S', prep:true},
+  {name:'Goodberry', range:'Touch', notes:'V/S/M', prep:true},
+  {name:'Healing Word', range:'60 ft', notes:'V', prep:true},
+  {name:'Jump', range:'Touch', notes:'V/S/M', prep:true},
+  {name:'Thunderwave', range:'Self/15 ft cube', notes:'V/S', prep:true, dmg:'2d8 Thunder', scale:'+1d8 per slot above 1st'},
+  {name:'Absorb Elements', range:'Self', notes:'S', prep:true},
+  {name:'Ice Knife', range:'60 ft/5 ft sphere', notes:'S/M', prep:true, dmg:'1d10 Pierce + 2d6 Cold', scale:'+1d6 cold per slot above 1st'},
+  {name:'Magic Missile', range:'120 ft', notes:'V/S', prep:true, dmg:'3×(1d4+1) Force', scale:'+1 dart per slot above 1st'},
+];
+const LVL2 = [
+  {name:'Moonbeam', range:'120 ft/5 ft cyl', notes:'V/S/M', prep:true, dmg:'2d10 Radiant', scale:'+1d10 per slot above 2nd'},
+  {name:'Pass without Trace', range:'Self/30 ft emanation', notes:'V/S/M', prep:true},
+  {name:'Heat Metal', range:'60 ft', notes:'V/S/M', prep:true, dmg:'2d8 Fire', scale:'+1d8 per slot above 2nd'},
+  {name:'Darkvision', range:'Touch', notes:'V/S/M', prep:true},
+  {name:'Flame Blade', range:'Self', notes:'V/S/M', prep:true, dmg:'3d6 Fire', scale:'+1d6 at char. level 5, 11, 17'},
+  {name:'Flaming Sphere', range:'60 ft/5 ft sphere', notes:'V/S/M', prep:true, dmg:'2d6 Fire', scale:'+1d6 per slot above 2nd'},
+  {name:'Hold Person', range:'60 ft', notes:'V/S/M', prep:true},
+  {name:'Misty Step', range:'Self', notes:'V (Fey Step)', prep:true},
+];
+const LVL3 = [];
+
+/* Paraphrased spell reference (2024 rules), original wording — not quoted from the book. */
+const SPELL_INFO = {
+  'Primal Savagery': {level:'Cantrip · Druid', time:'1 action', range:'Self', desc:"You channel primal power into your bite or claws for one melee spell attack, dealing acid damage. On a hit the wound keeps burning briefly for a touch of extra acid damage at higher character levels."},
+  'Spare the Dying': {level:'Cantrip · Druid', time:'1 action', range:'Touch', desc:"You touch a creature that has 0 hit points and stabilizes it, so it stops making death saving throws (unless something harms it again)."},
+  'Resistance': {level:'Cantrip · Druid', time:'1 action', range:'Touch', desc:"You touch a willing creature and grant it a bonus die it can add to one saving throw of its choice before the spell ends, up to a minute later."},
+  'Fire Bolt': {level:'Cantrip · Sorcerer', time:'1 action', range:'120 ft', desc:"You hurl a mote of fire at a target; on a hit it takes fire damage that scales up at higher character levels, and unattended flammable objects it strikes may ignite."},
+  'Message': {level:'Cantrip · Sorcerer', time:'1 action', range:'120 ft', desc:"You send a whispered word to a creature you can see, who hears it as if spoken right next to their ear and can whisper a reply back to you for the rest of the round."},
+  'Infestation': {level:'Cantrip · Sorcerer', time:'1 action', range:'30 ft', desc:"Tiny biting vermin swarm a creature within range; on a failed Constitution save it takes poison damage and can be forced to shift 5 feet in a random direction."},
+  'Poison Spray': {level:'Cantrip · Sorcerer', time:'1 action', range:'30 ft', desc:"You project a puff of noxious gas at a creature; on a failed Constitution save it takes poison damage that increases at higher character levels."},
+  'Cure Wounds': {level:'1st · Druid', time:'1 action', range:'Touch', desc:"A creature you touch regains hit points equal to a roll of your spellcasting die plus your spellcasting modifier. Casting it using a higher-level slot heals more."},
+  'Animal Friendship': {level:'1st · Druid', time:'1 action', range:'30 ft', desc:"You calm a beast you target, and unless it fails a Wisdom save it becomes charmed by you for the duration and won't attack you unless provoked."},
+  'Faerie Fire': {level:'1st · Druid', time:'1 action', range:'60 ft / 20 ft cube', desc:"Everything in the area is outlined in glowing light unless it makes a Dexterity save; outlined creatures can't benefit from being invisible, and attacks against them have advantage."},
+  'Entangle': {level:'1st · Druid', time:'1 action', range:'90 ft / 20 ft square', desc:"Grasping weeds and vines sprout in the area; creatures there must succeed a Strength save or be restrained, and difficult terrain fills the whole zone for the duration."},
+  'Goodberry': {level:'1st · Druid', time:'1 action', range:'Touch', desc:"You conjure up to ten magical berries. Each eaten berry restores a small number of hit points and provides enough nourishment to sustain a creature for a day."},
+  'Healing Word': {level:'1st · Druid', time:'1 bonus action', range:'60 ft', desc:"You speak a word of healing at range and the target regains hit points equal to a roll of your spellcasting die plus your modifier — handy when you need to heal without giving up your action."},
+  'Jump': {level:'1st · Druid', time:'1 action', range:'Touch', desc:"The target's jump distance is tripled for the spell's duration."},
+  'Thunderwave': {level:'1st · Druid', time:'1 action', range:'Self / 15 ft cube', desc:"A wave of thunderous force bursts from you; creatures in the area take thunder damage and are pushed back on a failed Constitution save, and unsecured objects are shoved too."},
+  'Absorb Elements': {level:'1st · Sorcerer', time:'1 reaction', range:'Self', desc:"Cast as a reaction to being hit by acid, cold, fire, lightning, or thunder damage, you halve that damage, and your next melee hit before the spell ends adds a bonus die of the same damage type."},
+  'Ice Knife': {level:'1st · Sorcerer', time:'1 action', range:'60 ft / 5 ft sphere', desc:"You make a ranged spell attack with a shard of ice for piercing damage, then it shatters — everyone nearby must make a Dexterity save or take cold damage."},
+  'Magic Missile': {level:'1st · Sorcerer', time:'1 action', range:'120 ft', desc:"You fire three glowing darts of force that automatically hit, splitting the damage among one or more targets you can see; more darts appear when cast with a higher-level slot."},
+  'Moonbeam': {level:'2nd · Druid', time:'1 action', range:'120 ft / 5 ft cylinder', desc:"A silvery beam of light shines down in a cylinder; creatures inside take radiant damage on a failed Constitution save, and shapechangers are forced back to their true form and have disadvantage on the save."},
+  'Pass without Trace': {level:'2nd · Druid', time:'1 action', range:'Self / 30 ft emanation', desc:"A veil of shadow clings to you and nearby allies, granting a large bonus to Stealth checks and making the group very hard to track for the duration."},
+  'Heat Metal': {level:'2nd · Druid', time:'1 action', range:'60 ft', desc:"You cause a manufactured metal object to glow red-hot; any creature touching it takes fire damage and, on its turn, must drop it or take the damage again unless it succeeds a Constitution save."},
+  'Darkvision': {level:'2nd · Druid', time:'1 action', range:'Touch', desc:"The target gains darkvision out to 60 feet for the duration, letting it see in dim light and total darkness as if it were dim light."},
+  'Flame Blade': {level:'2nd · Druid', time:'1 bonus action', range:'Self', desc:"You conjure a blade of fire in your hand, usable as a melee spell attack that deals fire damage; it sheds light like a torch and can be dismissed and recreated as a bonus action."},
+  'Flaming Sphere': {level:'2nd · Druid', time:'1 action', range:'60 ft / 5 ft sphere', desc:"A ten-foot-wide ball of fire appears and can be rolled around the battlefield as a bonus action, dealing fire damage to anyone it touches on a failed Dexterity save."},
+  'Hold Person': {level:'2nd · Druid', time:'1 action', range:'60 ft', desc:"A humanoid target must succeed a Wisdom save or become paralyzed for the duration, repeating the save at the end of each of its turns to try to break free."},
+  'Misty Step': {level:'2nd · Sorcerer (Fey Step)', time:'1 bonus action', range:'Self', desc:"You vanish in a puff of silvery mist and reappear in a spot you can see up to 30 feet away — a quick escape or repositioning tool."},
+};
+function getSpellInfo(name){
+  return SPELL_INFO[name] || {level:'Custom', time:'—', range:'—', desc:'No reference text yet for this spell — add your own notes in the Notes field, or check your source book for the full entry.'};
+}
+
+let state = null;
+let saveTimeout = null;
+
+function defaultState(){
+  return {
+    charName:'Arlet',
+    species:'Eladrin Elf',
+    classLevel:'Druid 4 / Sorcerer 1',
+    background:'Noble',
+    alignment:'Chaotic Good', faith:'Melora', age:'75', size:'Medium', height:"5'9\"", weight:'150 lb', eyes:'Hazel', hair:'Mahogany Brown', skin:'Fair',
+    pTraits:document.getElementById('pTraits')?.value,
+    abilities: Object.fromEntries(ABILITIES.map(a=>[a.key, a.score])),
+    savesProf: Object.fromEntries(SAVES.map(s=>[s.key, s.prof])),
+    skillsProf: Object.fromEntries(SKILLS.map(s=>[s.name, s.prof])),
+    ac:'16', initiative:'+3', speed:'30 ft', profBonus:'+3', passivePerception:'16', hitDice:'4d8+1d6',
+    hpMax:'32', hpCurrent:'32', hpTemp:'0',
+    deathSuccess:[false,false,false], deathFail:[false,false,false],
+    weapons: WEAPONS.slice(),
+    feyPool:[false,false,false,false],
+    wildShape:[false,false],
+    lucky:[false,false,false],
+    inspiration:false,
+    skillList: SKILLS.map(s=>s.name),
+    cantrips: CANTRIPS.slice(),
+    lvl1: LVL1.slice(), lvl2: LVL2.slice(), lvl3: LVL3.slice(),
+    slots1:[false,false,false,false],
+    slots2:[false,false,false],
+    slots3:[false,false],
+    cp:'0', sp:'0', ep:'0', gp:'107', pp:'0',
+    weightCarried:'254 lb', encumbered:'165 lb', pushDrag:'330 lb',
+    gear: GEAR.slice(),
+    attuned: [],
+    allies:null, appearance:null, backstory:null, features:null,
+    pIdeals:null, pBonds:null, pFlaws:null,
+  };
+}
+
+function abilityMod(score){
+  const m = Math.floor((score-10)/2);
+  return (m>=0?'+':'') + m;
+}
+function abilityModNum(score){ return Math.floor((score-10)/2); }
+function profBonusNum(){
+  const raw = (state.profBonus||'+3').toString().replace('+','');
+  const n = parseInt(raw,10);
+  return isNaN(n) ? 3 : n;
+}
+
+/* ============ RENDER ============ */
+function renderAbilities(){
+  const grid = document.getElementById('abilityGrid');
+  grid.innerHTML = '';
+  ABILITIES.forEach(a=>{
+    const score = state.abilities[a.key];
+    const div = document.createElement('div');
+    div.className='ability-box';
+    div.innerHTML = `
+      <div class="ability-name">${a.name}</div>
+      <input class="ability-score" type="text" data-ab="${a.key}" value="${score}">
+      <div class="ability-mod">${abilityMod(score)}</div>
+    `;
+    grid.appendChild(div);
+  });
+  grid.querySelectorAll('.ability-score').forEach(inp=>{
+    inp.addEventListener('input', e=>{
+      const key = e.target.dataset.ab;
+      const val = parseInt(e.target.value,10);
+      state.abilities[key] = isNaN(val) ? 10 : val;
+      renderAll();
+      queueSave();
+    });
+  });
+}
+
+function renderSaves(){
+  const box = document.getElementById('savesList');
+  box.innerHTML='';
+  SAVES.forEach(s=>{
+    const prof = state.savesProf[s.key];
+    const mod = abilityModNum(state.abilities[s.key]) + (prof? profBonusNum():0);
+    const row = document.createElement('div');
+    row.className='trait-row';
+    row.innerHTML = `
+      <span class="dot ${prof?'on':''}" data-save="${s.key}"></span>
+      <span class="trait-mod">${mod>=0?'+':''}${mod}</span>
+      <span class="trait-name">${s.name}</span>
+    `;
+    box.appendChild(row);
+  });
+  box.querySelectorAll('.dot').forEach(d=>{
+    d.addEventListener('click', ()=>{
+      const k = d.dataset.save;
+      state.savesProf[k] = !state.savesProf[k];
+      renderSaves(); queueSave();
+    });
+  });
+}
+
+function renderSkills(){
+  const box = document.getElementById('skillsList');
+  box.innerHTML='';
+  SKILLS.forEach(s=>{
+    const prof = state.skillsProf[s.name];
+    const mod = abilityModNum(state.abilities[s.ab]) + (prof? profBonusNum():0);
+    const row = document.createElement('div');
+    row.className='trait-row';
+    row.innerHTML = `
+      <span class="dot ${prof?'on':''}" data-skill="${s.name}"></span>
+      <span class="trait-mod">${mod>=0?'+':''}${mod}</span>
+      <span class="trait-name">${s.name}</span>
+      <span class="trait-abbr">${s.ab}</span>
+    `;
+    box.appendChild(row);
+  });
+  box.querySelectorAll('.dot').forEach(d=>{
+    d.addEventListener('click', ()=>{
+      const k = d.dataset.skill;
+      state.skillsProf[k] = !state.skillsProf[k];
+      renderSkills(); queueSave();
+    });
+  });
+}
+
+function renderPools(){
+  const feyBox = document.getElementById('feyPool');
+  feyBox.innerHTML = state.feyPool.map((spent,i)=>`<div class="pool-die ${spent?'spent':''}" data-pool="fey" data-i="${i}">d6</div>`).join('') +
+    `<span class="reset-link" data-reset="fey">reset</span>`;
+  const wsBox = document.getElementById('wildShapePool');
+  wsBox.innerHTML = state.wildShape.map((spent,i)=>`<div class="pool-die ${spent?'spent':''}" data-pool="ws" data-i="${i}">✦</div>`).join('') +
+    `<span class="reset-link" data-reset="ws">reset</span>`;
+  const luckyBox = document.getElementById('luckyPool');
+  luckyBox.innerHTML = state.lucky.map((spent,i)=>`<div class="pool-die ${spent?'spent':''}" data-pool="lucky" data-i="${i}">★</div>`).join('') +
+    `<span class="reset-link" data-reset="lucky">reset</span>`;
+
+  document.querySelectorAll('.pool-die').forEach(d=>{
+    d.addEventListener('click', ()=>{
+      const pool = d.dataset.pool, i = parseInt(d.dataset.i,10);
+      const arr = pool==='fey'?state.feyPool:pool==='ws'?state.wildShape:state.lucky;
+      arr[i] = !arr[i];
+      renderPools(); queueSave();
+    });
+  });
+  document.querySelectorAll('.reset-link').forEach(l=>{
+    l.addEventListener('click', ()=>{
+      const pool = l.dataset.reset;
+      const arr = pool==='fey'?state.feyPool:pool==='ws'?state.wildShape:state.lucky;
+      arr.fill(false);
+      renderPools(); queueSave();
+    });
+  });
+
+  document.getElementById('inspiration').checked = !!state.inspiration;
+}
+
+function takeShortRest(){
+  state.wildShape.fill(false);
+  renderPools();
+  queueSave();
+  flashRest('Short rest taken — Wild Shape uses restored.');
+}
+function takeLongRest(){
+  state.wildShape.fill(false);
+  state.feyPool.fill(false);
+  state.lucky.fill(false);
+  state.slots1.fill(false);
+  state.slots2.fill(false);
+  state.slots3.fill(false);
+  state.hpCurrent = state.hpMax;
+  state.hpTemp = '0';
+  state.deathSuccess = [false,false,false];
+  state.deathFail = [false,false,false];
+  document.getElementById('hpCurrent').value = state.hpCurrent;
+  document.getElementById('hpTemp').value = state.hpTemp;
+  renderPools(); renderSlots(); renderHP(); renderDeathSaves();
+  queueSave();
+  flashRest('Long rest taken — HP, spell slots, and all resources restored.');
+}
+function flashRest(msg){
+  const ind = document.getElementById('saveIndicator');
+  ind.textContent = '✦ ' + msg;
+  ind.classList.add('show');
+  clearTimeout(flashRest._t);
+  flashRest._t = setTimeout(()=>{
+    ind.classList.remove('show');
+    setTimeout(()=>{ ind.textContent = '✦ saved'; }, 400);
+  }, 2200);
+}
+
+function renderDeathSaves(){
+  const s = document.getElementById('dsSuccess'), f = document.getElementById('dsFail');
+  s.innerHTML = state.deathSuccess.map((v,i)=>`<span class="dot ${v?'on':''}" style="width:13px;height:13px;" data-ds="s${i}"></span>`).join('');
+  f.innerHTML = state.deathFail.map((v,i)=>`<span class="dot ${v?'on':''}" style="width:13px;height:13px; border-color:var(--rust);" data-ds="f${i}"></span>`).join('');
+  document.querySelectorAll('[data-ds]').forEach(d=>{
+    d.addEventListener('click', ()=>{
+      const val = d.dataset.ds; const type = val[0]; const i = parseInt(val.slice(1),10);
+      if(type==='s') state.deathSuccess[i] = !state.deathSuccess[i];
+      else state.deathFail[i] = !state.deathFail[i];
+      renderDeathSaves(); queueSave();
+    });
+  });
+}
+
+function renderWeapons(){
+  const tbody = document.getElementById('weaponTable');
+  tbody.innerHTML='';
+  state.weapons.forEach((w,i)=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><span class="editable-cell" contenteditable="true" data-f="name" data-i="${i}">${escapeHtml(w.name)}</span></td>
+      <td style="width:50px;"><span class="editable-cell" contenteditable="true" data-f="hit" data-i="${i}">${escapeHtml(w.hit)}</span></td>
+      <td><span class="editable-cell" contenteditable="true" data-f="dmg" data-i="${i}">${escapeHtml(w.dmg)}</span></td>
+      <td><span class="editable-cell" contenteditable="true" data-f="notes" data-i="${i}">${escapeHtml(w.notes)}</span></td>
+      <td><span class="row-del" data-del="${i}">✕</span></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('.editable-cell').forEach(cell=>{
+    cell.addEventListener('input', e=>{
+      const i = parseInt(e.target.dataset.i,10), f = e.target.dataset.f;
+      state.weapons[i][f] = e.target.textContent; queueSave();
+    });
+    cell.addEventListener('keydown', e=>{
+      if(e.key === 'Enter'){ e.preventDefault(); e.target.blur(); }
+    });
+  });
+  tbody.querySelectorAll('[data-del]').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      state.weapons.splice(parseInt(el.dataset.del,10),1);
+      renderWeapons(); queueSave();
+    });
+  });
+}
+function addWeaponRow(){ state.weapons.push({name:'New Attack',hit:'+0',dmg:'',notes:''}); renderWeapons(); queueSave(); }
+
+function renderGear(){
+  const tbody = document.getElementById('gearTable');
+  tbody.innerHTML='';
+  state.gear.forEach((g,i)=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><input type="text" value="${escapeHtml(g.name)}" data-f="name" data-i="${i}"></td>
+      <td style="width:50px;"><input type="text" value="${escapeHtml(String(g.qty))}" data-f="qty" data-i="${i}"></td>
+      <td style="width:70px;"><input type="text" value="${escapeHtml(g.weight)}" data-f="weight" data-i="${i}"></td>
+      <td><span class="row-del" data-del="${i}">✕</span></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('input').forEach(inp=>{
+    inp.addEventListener('input', e=>{
+      const i = parseInt(e.target.dataset.i,10), f = e.target.dataset.f;
+      state.gear[i][f] = e.target.value; queueSave();
+    });
+  });
+  tbody.querySelectorAll('[data-del]').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      state.gear.splice(parseInt(el.dataset.del,10),1);
+      renderGear(); queueSave();
+    });
+  });
+}
+function addGearRow(){ state.gear.push({name:'New Item',qty:1,weight:''}); renderGear(); queueSave(); }
+
+function renderAttuned(){
+  const tbody = document.getElementById('attunedTable');
+  tbody.innerHTML='';
+  state.attuned.forEach((g,i)=>{
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td><input type="text" value="${escapeHtml(g.name)}" data-f="name" data-i="${i}"></td>
+      <td><input type="text" value="${escapeHtml(g.notes)}" data-f="notes" data-i="${i}"></td>
+      <td><span class="row-del" data-del="${i}">✕</span></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('input').forEach(inp=>{
+    inp.addEventListener('input', e=>{
+      const i = parseInt(e.target.dataset.i,10), f = e.target.dataset.f;
+      state.attuned[i][f] = e.target.value; queueSave();
+    });
+  });
+  tbody.querySelectorAll('[data-del]').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      state.attuned.splice(parseInt(el.dataset.del,10),1);
+      renderAttuned(); queueSave();
+    });
+  });
+}
+function addAttunedRow(){ state.attuned.push({name:'New Item',notes:''}); renderAttuned(); queueSave(); }
+
+function renderSpellTable(tableId, list, withPrep, plainText){
+  const tbody = document.getElementById(tableId);
+  tbody.innerHTML='';
+  list.forEach((sp,i)=>{
+    const tr = document.createElement('tr');
+    const nameCell = plainText
+      ? `<td><span class="editable-cell" contenteditable="true" data-tbl="${tableId}" data-f="name" data-i="${i}">${escapeHtml(sp.name)}</span></td>`
+      : `<td><input type="text" value="${escapeHtml(sp.name)}" data-tbl="${tableId}" data-f="name" data-i="${i}"></td>`;
+    const rangeCell = plainText
+      ? `<td style="width:110px;"><span class="editable-cell" contenteditable="true" data-tbl="${tableId}" data-f="range" data-i="${i}">${escapeHtml(sp.range)}</span></td>`
+      : `<td style="width:110px;"><input type="text" value="${escapeHtml(sp.range)}" data-tbl="${tableId}" data-f="range" data-i="${i}"></td>`;
+    const notesCell = plainText
+      ? `<td><span class="editable-cell" contenteditable="true" data-tbl="${tableId}" data-f="notes" data-i="${i}">${escapeHtml(sp.notes)}</span></td>`
+      : `<td><input type="text" value="${escapeHtml(sp.notes)}" data-tbl="${tableId}" data-f="notes" data-i="${i}"></td>`;
+    tr.innerHTML = `
+      ${withPrep ? `<td style="width:30px;"><input type="checkbox" class="checkbox-native" data-prep="${tableId}" data-i="${i}" ${sp.prep?'checked':''}></td>` : ''}
+      ${nameCell}
+      ${rangeCell}
+      ${notesCell}
+      <td style="width:30px;"><button class="info-btn" data-info-name="${escapeHtml(sp.name)}" title="View description">i</button></td>
+      <td><span class="row-del" data-tbl-del="${tableId}" data-i="${i}">✕</span></td>
+    `;
+    tbody.appendChild(tr);
+  });
+  tbody.querySelectorAll('[data-info-name]').forEach(btn=>{
+    btn.addEventListener('click', ()=> openSpellModal(btn.dataset.infoName));
+  });
+  tbody.querySelectorAll('input[type=text]').forEach(inp=>{
+    inp.addEventListener('input', e=>{
+      const i = parseInt(e.target.dataset.i,10), f = e.target.dataset.f;
+      list[i][f] = e.target.value; queueSave();
+      if(f==='name') renderDamageSpells();
+    });
+  });
+  tbody.querySelectorAll('.editable-cell').forEach(cell=>{
+    cell.addEventListener('input', e=>{
+      const i = parseInt(e.target.dataset.i,10), f = e.target.dataset.f;
+      list[i][f] = e.target.textContent; queueSave();
+      if(f==='name') renderDamageSpells();
+    });
+    cell.addEventListener('keydown', e=>{
+      if(e.key === 'Enter'){ e.preventDefault(); e.target.blur(); }
+    });
+  });
+  tbody.querySelectorAll('input[type=checkbox]').forEach(inp=>{
+    inp.addEventListener('change', e=>{
+      const i = parseInt(e.target.dataset.i,10);
+      list[i].prep = e.target.checked; queueSave();
+      renderDamageSpells();
+    });
+  });
+  tbody.querySelectorAll('[data-tbl-del]').forEach(el=>{
+    el.addEventListener('click', ()=>{
+      list.splice(parseInt(el.dataset.i,10),1);
+      renderSpellTable(tableId, list, withPrep, plainText); queueSave();
+      renderDamageSpells();
+    });
+  });
+}
+function addSpellRow(tableId, withPrep){
+  const map = {cantripTable:'cantrips', lvl1Table:'lvl1', lvl2Table:'lvl2', lvl3Table:'lvl3'};
+  const list = state[map[tableId]];
+  list.push({name:'New Spell', range:'', notes:'', prep:false});
+  renderSpellTable(tableId, list, !!withPrep, tableId==='cantripTable');
+  renderDamageSpells();
+  queueSave();
+}
+
+function renderSlots(){
+  [['slots1',state.slots1],['slots2',state.slots2],['slots3',state.slots3]].forEach(([id,arr])=>{
+    const box = document.getElementById(id);
+    if(box) box.innerHTML = arr.map((used,i)=>`<div class="slot-circle ${used?'used':''}" data-slot="${id}" data-i="${i}"></div>`).join('');
+  });
+  [['slotsCombat1',state.slots1],['slotsCombat2',state.slots2],['slotsCombat3',state.slots3]].forEach(([id,arr])=>{
+    const box = document.getElementById(id);
+    if(box) box.innerHTML = arr.map((used,i)=>`<div class="slot-circle ${used?'used':''}" data-src="${id}" data-i="${i}"></div>`).join('');
+  });
+  document.querySelectorAll('.slot-circle').forEach(c=>{
+    c.addEventListener('click', ()=>{
+      const srcId = c.dataset.slot || c.dataset.src;
+      const level = srcId.includes('1') ? 'slots1' : srcId.includes('2') ? 'slots2' : 'slots3';
+      const arr = state[level];
+      const i = parseInt(c.dataset.i,10);
+      arr[i] = !arr[i];
+      renderSlots(); queueSave();
+    });
+  });
+}
+
+function renderDamageSpells(){
+  const tbody = document.getElementById('damageSpellTable');
+  if(!tbody) return;
+  const rows = [];
+  state.cantrips.forEach(sp=>{ if(sp.dmg) rows.push({name:sp.name, lvl:'Cantrip', dmg:sp.dmg, scale:sp.scale}); });
+  state.lvl1.forEach(sp=>{ if(sp.dmg && sp.prep) rows.push({name:sp.name, lvl:'1st', dmg:sp.dmg, scale:sp.scale}); });
+  state.lvl2.forEach(sp=>{ if(sp.dmg && sp.prep) rows.push({name:sp.name, lvl:'2nd', dmg:sp.dmg, scale:sp.scale}); });
+  state.lvl3.forEach(sp=>{ if(sp.dmg && sp.prep) rows.push({name:sp.name, lvl:'3rd', dmg:sp.dmg, scale:sp.scale}); });
+  tbody.innerHTML = rows.length ? rows.map(r=>`
+    <tr>
+      <td>${escapeHtml(r.name)}</td>
+      <td style="width:60px;">${escapeHtml(r.lvl)}</td>
+      <td>${escapeHtml(r.dmg)}</td>
+      <td class="muted">${escapeHtml(r.scale||'—')}</td>
+    </tr>
+  `).join('') : `<tr><td colspan="4" class="muted">No damage-dealing spells prepared yet — check the Prep box on the Spells page.</td></tr>`;
+}
+
+function renderHP(){
+  const max = parseInt(state.hpMax,10)||1;
+  const cur = Math.max(0, Math.min(parseInt(state.hpCurrent,10)||0, max));
+  document.getElementById('hpBar').style.width = Math.round((cur/max)*100)+'%';
+}
+function getHPAmount(){
+  const el = document.getElementById('hpAmount');
+  const amt = parseInt(el.value,10);
+  return isNaN(amt) || amt <= 0 ? 0 : amt;
+}
+function clearHPAmount(){
+  document.getElementById('hpAmount').value = '';
+}
+function applyDamage(){
+  const amt = getHPAmount();
+  if(!amt) return;
+  let temp = parseInt(state.hpTemp,10)||0;
+  let cur = parseInt(state.hpCurrent,10)||0;
+  let remaining = amt;
+  if(temp > 0){
+    const absorbed = Math.min(temp, remaining);
+    temp -= absorbed;
+    remaining -= absorbed;
+  }
+  cur = Math.max(0, cur - remaining);
+  state.hpTemp = String(temp);
+  state.hpCurrent = String(cur);
+  document.getElementById('hpTemp').value = state.hpTemp;
+  document.getElementById('hpCurrent').value = state.hpCurrent;
+  clearHPAmount();
+  renderHP(); queueSave();
+}
+function applyHeal(){
+  const amt = getHPAmount();
+  if(!amt) return;
+  const max = parseInt(state.hpMax,10)||0;
+  let cur = parseInt(state.hpCurrent,10)||0;
+  cur = Math.min(max, cur + amt);
+  state.hpCurrent = String(cur);
+  document.getElementById('hpCurrent').value = state.hpCurrent;
+  clearHPAmount();
+  renderHP(); queueSave();
+}
+
+function escapeHtml(str){
+  return (str??'').toString().replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderAll(){
+  renderAbilities(); renderSaves(); renderSkills(); renderPools(); renderDeathSaves();
+  renderWeapons(); renderGear(); renderAttuned();
+  renderSpellTable('cantripTable', state.cantrips, false, true);
+  renderSpellTable('lvl1Table', state.lvl1, true);
+  renderSpellTable('lvl2Table', state.lvl2, true);
+  renderSpellTable('lvl3Table', state.lvl3, true);
+  renderSlots(); renderHP(); renderDamageSpells();
+}
+
+/* ============ SIMPLE FIELD BINDINGS ============ */
+const SIMPLE_FIELDS = ['species','classLevel','background','alignment','faith','age','size','height','weight','eyes','hair','skin',
+  'ac','initiative','speed','profBonus','passivePerception','hitDice','hpMax','hpCurrent','hpTemp',
+  'cp','sp','ep','gp','pp','weightCarried','encumbered','pushDrag',
+  'pTraits','pIdeals','pBonds','pFlaws','allies','appearance','backstory','features'];
+
+function bindSimpleFields(){
+  SIMPLE_FIELDS.forEach(id=>{
+    const el = document.getElementById(id);
+    if(!el) return;
+    el.value = state[id] ?? el.value;
+    el.addEventListener('input', ()=>{
+      state[id] = el.value;
+      if(id==='hpMax'||id==='hpCurrent') renderHP();
+      queueSave();
+    });
+  });
+  const nameEl = document.getElementById('charName');
+  nameEl.textContent = state.charName || nameEl.textContent;
+  nameEl.addEventListener('input', ()=>{ state.charName = nameEl.textContent.trim(); queueSave(); });
+
+  const insp = document.getElementById('inspiration');
+  insp.addEventListener('change', ()=>{ state.inspiration = insp.checked; queueSave(); });
+}
+
+/* ============ SPELL MODAL ============ */
+function openSpellModal(name){
+  const info = getSpellInfo(name);
+  document.getElementById('spellModalName').textContent = name;
+  document.getElementById('spellModalMeta').innerHTML = `
+    <span><b>${escapeHtml(info.level)}</b></span>
+    <span>Casting Time: <b>${escapeHtml(info.time)}</b></span>
+    <span>Range: <b>${escapeHtml(info.range)}</b></span>
+  `;
+  document.getElementById('spellModalDesc').textContent = info.desc;
+  document.getElementById('spellModal').classList.add('show');
+}
+function closeSpellModal(){
+  document.getElementById('spellModal').classList.remove('show');
+}
+document.getElementById('spellModalClose').addEventListener('click', closeSpellModal);
+document.getElementById('spellModal').addEventListener('click', e=>{
+  if(e.target.id === 'spellModal') closeSpellModal();
+});
+document.addEventListener('keydown', e=>{
+  if(e.key === 'Escape') closeSpellModal();
+});
+
+/* ============ TABS ============ */
+document.getElementById('tabs').addEventListener('click', e=>{
+  if(!e.target.classList.contains('tab-btn')) return;
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.tabpanel').forEach(p=>p.classList.remove('active'));
+  e.target.classList.add('active');
+  document.getElementById('tab-'+e.target.dataset.tab).classList.add('active');
+});
+
+/* ============ PERSISTENCE ============ */
+const STORAGE_KEY = 'arlet-character-sheet-v1';
+let storageBroken = false;
+let lastStorageWarnAt = 0;
+let activeStorageMode = null; // 'claude' | 'local' | null
+
+function claudeStorageUsable(){
+  return typeof window.storage !== 'undefined'
+    && window.storage
+    && typeof window.storage.set === 'function';
+}
+function localStorageUsable(){
+  try{
+    const testKey = '__arlet_test__';
+    window.localStorage.setItem(testKey, '1');
+    window.localStorage.removeItem(testKey);
+    return true;
+  }catch(err){
+    return false;
+  }
+}
+
+/* Try Claude's storage first (works inside the Claude artifact panel);
+   fall back to the browser's own localStorage (works when the file is
+   opened directly in a normal browser tab, outside Claude). */
+async function persistSave(json){
+  if(claudeStorageUsable()){
+    try{
+      await window.storage.set(STORAGE_KEY, json);
+      activeStorageMode = 'claude';
+      return true;
+    }catch(err){
+      console.error('Claude storage save failed, trying localStorage', err);
+    }
+  }
+  if(localStorageUsable()){
+    try{
+      window.localStorage.setItem(STORAGE_KEY, json);
+      activeStorageMode = 'local';
+      return true;
+    }catch(err){
+      console.error('localStorage save failed', err);
+    }
+  }
+  activeStorageMode = null;
+  return false;
+}
+async function persistLoad(){
+  if(claudeStorageUsable()){
+    try{
+      const res = await window.storage.get(STORAGE_KEY);
+      if(res && res.value){ activeStorageMode = 'claude'; return res.value; }
+    }catch(err){ /* fall through */ }
+  }
+  if(localStorageUsable()){
+    try{
+      const val = window.localStorage.getItem(STORAGE_KEY);
+      if(val){ activeStorageMode = 'local'; return val; }
+    }catch(err){ /* fall through */ }
+  }
+  return null;
+}
+
+function queueSave(){
+  clearTimeout(saveTimeout);
+  saveTimeout = setTimeout(doSave, 500);
+}
+async function doSave(){
+  const ok = await persistSave(JSON.stringify(state));
+  if(ok){
+    storageBroken = false;
+    flashSaved();
+  }else{
+    storageBroken = true;
+    warnStorageUnavailable();
+  }
+}
+function warnStorageUnavailable(){
+  const banner = document.getElementById('storageBanner');
+  if(banner) banner.style.display = 'block';
+  // Avoid spamming the UI with a failure notice on every keystroke —
+  // surface it at most once every 15 seconds.
+  const now = Date.now();
+  if(now - lastStorageWarnAt < 15000) return;
+  lastStorageWarnAt = now;
+  const ind = document.getElementById('saveIndicator');
+  ind.textContent = '⚠ Auto-save unavailable — use the Save or Download Backup button';
+  ind.classList.add('show');
+  clearTimeout(flashSaved._t);
+  flashSaved._t = setTimeout(()=>{
+    ind.classList.remove('show');
+    setTimeout(()=>{ ind.textContent = '✦ saved'; }, 400);
+  }, 4000);
+}
+function flashSaved(){
+  const ind = document.getElementById('saveIndicator');
+  ind.textContent = activeStorageMode === 'local' ? '✦ saved in this browser' : '✦ saved';
+  ind.classList.add('show');
+  clearTimeout(flashSaved._t);
+  flashSaved._t = setTimeout(()=>ind.classList.remove('show'), 1400);
+}
+
+async function manualSave(){
+  clearTimeout(saveTimeout);
+  const btn = document.getElementById('manualSaveBtn');
+  const originalText = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = '🍂 Saving…';
+
+  const ok = await persistSave(JSON.stringify(state));
+  if(ok){
+    storageBroken = false;
+    btn.textContent = activeStorageMode === 'local' ? '✦ Saved in this browser!' : '✦ Saved!';
+    btn.classList.add('just-saved');
+    flashSaved();
+  }else{
+    storageBroken = true;
+    btn.textContent = '⚠ Save failed — try Download Backup';
+  }
+  setTimeout(()=>{
+    btn.textContent = originalText;
+    btn.classList.remove('just-saved');
+    btn.disabled = false;
+  }, 1800);
+}
+
+/* ---- Export / Import backup — works everywhere, regardless of storage access ---- */
+function downloadBackup(){
+  const json = JSON.stringify(state, null, 2);
+  const blob = new Blob([json], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const safeName = (state.charName || 'character').replace(/[^a-z0-9\-_]+/gi, '_');
+  a.href = url;
+  a.download = `${safeName}-sheet-backup.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+function triggerImportBackup(){
+  document.getElementById('importFileInput').click();
+}
+function importBackup(fileInput){
+  const file = fileInput.files && fileInput.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = (e)=>{
+    try{
+      const loaded = JSON.parse(e.target.result);
+      const base = defaultState();
+      state = Object.assign(base, loaded);
+      reconcileStateDefaults(base);
+      renderAll();
+      bindSimpleFields();
+      queueSave();
+      flashSaved();
+    }catch(err){
+      console.error('Import failed', err);
+      alert('That file could not be read as a character sheet backup.');
+    }
+  };
+  reader.readAsText(file);
+  fileInput.value = '';
+}
+
+
+function reconcileStateDefaults(base){
+  // ensure nested defaults exist even if partial save
+  if(!state.abilities) state.abilities = base.abilities;
+  if(!state.savesProf) state.savesProf = base.savesProf;
+  if(!state.skillsProf) state.skillsProf = base.skillsProf;
+  if(!state.weapons) state.weapons = base.weapons;
+  if(!state.gear) state.gear = base.gear;
+  if(!state.attuned) state.attuned = base.attuned;
+  if(!state.cantrips) state.cantrips = base.cantrips;
+  if(!state.lvl1) state.lvl1 = base.lvl1;
+  if(!state.lvl2) state.lvl2 = base.lvl2;
+  if(!state.lvl3) state.lvl3 = base.lvl3;
+  if(!state.slots1) state.slots1 = base.slots1;
+  if(!state.slots2) state.slots2 = base.slots2;
+  if(!state.slots3) state.slots3 = base.slots3;
+  if(!state.feyPool) state.feyPool = base.feyPool;
+  if(!state.wildShape) state.wildShape = base.wildShape;
+  if(!state.lucky) state.lucky = base.lucky;
+  if(!state.deathSuccess) state.deathSuccess = base.deathSuccess;
+  if(!state.deathFail) state.deathFail = base.deathFail;
+  // backfill damage data onto spells saved before the "dmg"/"scale" fields existed
+  [['cantrips',base.cantrips],['lvl1',base.lvl1],['lvl2',base.lvl2],['lvl3',base.lvl3]].forEach(([key, defList])=>{
+    state[key].forEach(sp=>{
+      const match = defList.find(d=>d.name===sp.name);
+      if(!sp.dmg && match && match.dmg) sp.dmg = match.dmg;
+      if(!sp.scale && match && match.scale) sp.scale = match.scale;
+    });
+  });
+  // mark every prepared-tracked spell (1st level and up) as prepared — one-time migration only
+  if(!state.allPreparedMigration){
+    [state.lvl1, state.lvl2, state.lvl3].forEach(list=>{
+      list.forEach(sp=>{ sp.prep = true; });
+    });
+    state.allPreparedMigration = true;
+  }
+  // add damage-spell rows to the Weapon Attacks table — one-time migration only
+  if(!state.combatSpellRowsMigration){
+    const existingNames = new Set(state.weapons.map(w=>w.name));
+    base.weapons.forEach(w=>{
+      if(!existingNames.has(w.name) && ['Thunderwave','Magic Missile','Moonbeam','Heat Metal','Flame Blade','Flaming Sphere'].includes(w.name)){
+        state.weapons.push(w);
+      }
+    });
+    state.combatSpellRowsMigration = true;
+  }
+}
+
+async function loadState(){
+  let loaded = null;
+  try{
+    const raw = await persistLoad();
+    if(raw) loaded = JSON.parse(raw);
+  }catch(err){
+    // no saved data yet, or it couldn't be parsed
+  }
+  const base = defaultState();
+  state = loaded ? Object.assign(base, loaded) : base;
+  reconcileStateDefaults(base);
+}
+
+async function init(){
+  await loadState();
+  bindSimpleFields();
+  renderAll();
+  if(!claudeStorageUsable() && !localStorageUsable()){
+    const banner = document.getElementById('storageBanner');
+    if(banner) banner.style.display = 'block';
+  } else {
+    if(activeStorageMode === 'local'){
+      const banner = document.getElementById('storageBanner');
+      if(banner){
+        banner.innerHTML = 'ℹ Saving locally in this browser (not through Claude). Your edits will persist here as long as you use the same browser on this device — use <strong>Download Backup</strong> if you want a portable copy or plan to switch devices.';
+        banner.classList.add('storage-banner-info');
+        banner.style.display = 'block';
+      }
+    }
+    queueSave();
+  }
+  // App install affordances
+  if(isStandalone()){
+    const section = document.getElementById('appInstallSection');
+    if(section) section.style.display = 'none';
+  } else if(isIOS()){
+    const btn = document.getElementById('iosHelpBtn');
+    if(btn) btn.style.display = 'inline-flex';
+  }
+  // Android/Chrome installability is handled by the beforeinstallprompt listener above,
+  // which reveals #installAppBtn automatically when the browser judges the page installable.
+}
+init();
+</script>
+</body>
+</html>
